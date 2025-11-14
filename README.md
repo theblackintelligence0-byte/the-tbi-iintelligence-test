@@ -1,1 +1,1 @@
-# the-tbi-iintelligence-test
+# The-TBI-Intelligence-Test
